@@ -1,0 +1,24 @@
+% Frise des missions : adaptez les dates et les intitulés.
+\begin{figure}[H]
+  \centering
+  \resizebox{\textwidth}{!}{%
+    \begin{ganttchart}[
+        vgrid, hgrid,
+        x unit=0.7cm, y unit title=0.75cm, y unit chart=0.75cm,
+        time slot format=isodate, time slot unit=month,
+        title/.style={fill=partner!10, draw=partner},
+        title label font=\bfseries\tiny\color{partnerdark},
+        bar/.style={fill=partner, draw=partnerdark}, bar height=0.45,
+        group/.style={fill=utcyellow!80, draw=utcyellow!40!black}, group height=0.35
+      ]{2025-09-01}{2026-08-31}
+      \gantttitlecalendar{year, month=shortname} \\
+      \ganttgroup{Intégration}{2025-09-01}{2025-10-31} \\
+      \ganttbar{Formations}{2025-09-01}{2025-10-15} \\
+      \ganttgroup{Projets}{2025-10-15}{2026-06-30} \\
+      \ganttbar{Projet A}{2025-10-15}{2026-01-31} \\
+      \ganttbar{Projet B}{2026-02-01}{2026-06-30} \\
+      \ganttgroup{Transverse}{2025-09-01}{2026-08-31} \\
+      \ganttbar{Suivi continu}{2025-10-01}{2026-08-31}
+    \end{ganttchart}}
+  \caption{Frise chronologique des missions}
+\end{figure}

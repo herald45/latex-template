@@ -1,0 +1,51 @@
+% Rapport UTC x entreprise (ex. rapport d'apprentissage AE01 / AE02).
+% Déposez le logo de l'entreprise dans branding/partner_logo.png.
+\documentclass{utc-partner-report}
+
+\usepackage{pgfgantt}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+% Couleurs de l'entreprise (facultatif, sinon bleu par défaut)
+% \definecolor{partner}{RGB}{78,93,120}
+% \definecolor{partnerlight}{RGB}{134,154,184}
+% \definecolor{partnerdark}{RGB}{45,55,75}
+
+\UV{AE01}
+\title{Rapport d'apprentissage \\ Première année}
+\subtitle{Nom de l'entreprise -- site}
+\author{Prénom NOM}
+\partner{Entreprise}
+\partnerlogo{branding/partner_logo.png}
+\supervisor{Prénom NOM}
+\tuteurentreprise{Prénom NOM}
+\service{Nom du service}
+\periode{Septembre 2025 -- Août 2026}
+
+\begin{document}
+
+\maketitlepage
+
+\tableofcontents
+\thispagestyle{empty}
+\clearpage
+\listoffigures
+\thispagestyle{empty}
+\clearpage
+\setcounter{page}{1}
+
+\input{sections/01-introduction}
+\clearpage
+\input{sections/02-activite}
+\clearpage
+\input{sections/03-etonnement}
+\clearpage
+\input{sections/04-analyse}
+\clearpage
+\input{sections/05-conclusion}
+\clearpage
+
+\input{annexes/annexes}
+
+\end{document}
