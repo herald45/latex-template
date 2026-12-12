@@ -1,0 +1,19 @@
+% Caractères spéciaux LaTeX échappés et accents dans tous les champs des
+% macros : rien ne casse la compilation et le texte reste extractible.
+% test: pages=1
+% test: text=R&D
+% test: text=100%
+% test: text=Œuvre
+% test: text=Éloïse
+\documentclass{resume}
+\begin{document}
+\cvheader{Éloïse D'Aubigné-Núñez}{%
+  C\# \cvsep C++ \cvsep 100\% \cvsep \$ \cvsep snake\_case \cvsep \{\} \cvsep \textasciitilde}
+\section{Compétences \& Langues}
+\entry{R\&D Lab -- Œuvre \& Cie}{Saint-Étienne}
+      {Ingénieure « data » -- budget 10\,000\,€}{Déc. 2025 -- Présent}
+\begin{itemize}
+  \item Accents et ligatures : æ, œ, ß, ç, à, â, ê, ë, î, ï, ô, ù, û, ü, ÿ.
+  \item \ph{à compléter}
+\end{itemize}
+\end{document}

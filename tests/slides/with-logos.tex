@@ -1,0 +1,23 @@
+% Avec branding/utc_sigle.png et des logos dans logos/, les images s'affichent
+% sur la slide de titre et dans les blocs sans déborder.
+% test: logos
+% test: pages=2
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usetheme{UTCRouge}
+\title{Soutenance de test}
+\subtitle{Avec logos}
+\author{Prénom NOM}
+\institute{UTC}
+\begin{document}
+\utctitleframe
+\begin{frame}{Équipe}
+  \begin{columns}[T,onlytextwidth]
+    \column{.48\textwidth}
+    \begin{block}{Prénom NOM}\organisme{Entreprise A}{entreprise-a.pdf}Mission.\end{block}
+    \column{.48\textwidth}
+    \begin{block}{Prénom NOM}\organisme{Entreprise B}{entreprise-b.pdf}Mission.\end{block}
+  \end{columns}
+\end{frame}
+\end{document}

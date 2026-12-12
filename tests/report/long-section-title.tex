@@ -1,0 +1,15 @@
+% Non-régression du commit c49d54e : un titre de section très long passe à la
+% ligne dans l'en-tête de page, dans le titre souligné et dans la table des
+% matières, sans déborder dans la marge.
+\documentclass{utc-report}
+\UV{TEST01}
+\title{Titre long}
+\author{Prénom NOM}
+\begin{document}
+\tableofcontents
+\clearpage
+\section{Un titre de section volontairement très long pour vérifier que l'en-tête de page le renvoie à la ligne au lieu de déborder dans la marge droite}
+Texte de la première page de la section.
+\clearpage
+Texte de la deuxième page : l'en-tête reprend le titre long.
+\end{document}

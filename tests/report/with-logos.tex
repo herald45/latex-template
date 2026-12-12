@@ -1,0 +1,15 @@
+% Avec des logos dans branding/, ils remplacent le texte de repli sur la page
+% de garde, et les logos partenaires optionnels s'affichent sans déborder.
+% test: logos
+% test: notext=Université de Technologie de Compiègne
+\documentclass{utc-report}
+\UV{TEST01}
+\title{Rapport avec logos}
+\author{Prénom NOM}
+\partnerlogotitle{branding/partner_logo.png}
+\partnerlogofooter{branding/partner_logo.png}
+\begin{document}
+\maketitlepage
+\section{Introduction}
+Texte.
+\end{document}

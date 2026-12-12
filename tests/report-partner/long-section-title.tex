@@ -1,0 +1,12 @@
+% Même non-régression que pour le rapport UTC (commit c49d54e) : un titre de
+% section très long ne fait pas déborder l'en-tête de page.
+\documentclass{utc-partner-report}
+\UV{AE01}
+\title{Titre long}
+\author{Prénom NOM}
+\begin{document}
+\section{Un titre de section volontairement très long pour vérifier que l'en-tête de page le renvoie à la ligne au lieu de déborder dans la marge droite}
+Texte de la première page de la section.
+\clearpage
+Texte de la deuxième page : l'en-tête reprend le titre long.
+\end{document}

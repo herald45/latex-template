@@ -1,0 +1,19 @@
+% \citeentretien lit un CSV séparé par des barres verticales : le texte peut
+% contenir des points-virgules (actifs avec babel french), des accents et des
+% guillemets. Un identifiant absent n'affiche rien et ne casse rien.
+% test: text=second point
+% test: text=Accents éèàç
+% test: notext=INCONNU
+\begin{filecontents*}[overwrite]{citations-test.csv}
+id|texte|entretien|participant
+Q1|Premier point; second point.|1|Participant A
+Q2|Accents éèàç et « guillemets ».|2|Participant B
+\end{filecontents*}
+\documentclass{utc-report}
+\citationsfile{citations-test.csv}
+\begin{document}
+\section{Entretiens}
+\citeentretien{Q1}
+\citeentretien{Q2}
+\citeentretien{INCONNU}
+\end{document}

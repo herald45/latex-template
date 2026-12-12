@@ -1,0 +1,23 @@
+% Des noms d'organisation, intitulés, lieux et dates très longs passent à la
+% ligne sans déborder dans la marge, et le CV tient toujours sur une page.
+% test: pages=1
+\documentclass{resume}
+\begin{document}
+\cvheader{Prénom Composé Très-Long NOM DE FAMILLE}{%
+  +33\,6\,00\,00\,00\,00 \cvsep prenom.nom@etu.utc.fr \cvsep
+  linkedin.com/in/prenom-nom \cvsep github.com/prenom-nom \cvsep
+  Compiègne, France}
+\section{Education}
+\entry{Université de Technologie de Compiègne (UTC) -- Alliance Sorbonne Université -- Département Génie Informatique}
+      {Compiègne, France}
+      {Diplôme d'Ingénieur (MSc), Computer Science -- Artificial Intelligence and Data Science major, apprenticeship track}
+      {September 2025 -- August 2028}
+\gap
+\entry{University name}{City, Country}{BSc in Computer Science}{2022 -- 2025}
+\section{Projects}
+\oneline{\textbf{Projet au nom particulièrement long} -- Python, PyTorch, FastAPI, React, PostgreSQL, Docker, équipe de cinq personnes}
+        {Sep 2025 -- Jan 2026}
+\begin{itemize}
+  \item Une puce volontairement longue qui décrit en détail le contexte, l'action menée, les outils utilisés et le résultat chiffré obtenu à la fin du projet.
+\end{itemize}
+\end{document}

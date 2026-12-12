@@ -1,0 +1,31 @@
+% Toutes les macros de mise en page du thème : \visuel, \source, \etape,
+% \barreduree et \demo, dont le bouton renvoie vers une slide de secours qui
+% existe (aucun lien cassé). Titre, pied de page et date minimaux.
+% test: pages=3
+% test: text=Support de secours
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usetheme{UTCRouge}
+\title{Macros}
+\author{Prénom NOM}
+\begin{document}
+\begin{frame}{Étapes et durées}
+  \begin{columns}[T,onlytextwidth]
+    \column{.48\textwidth}
+    \etape{1. Mesurer}{Ce qui a été mesuré.}
+    \etape{2. Comparer}{Ce que la comparaison montre.}
+    \column{.48\textwidth}
+    \begin{tabular}{l l r}
+      \barreduree{A}{2.3}{2,3 s}
+      \barreduree{B}{4.1}{4,1 s}
+    \end{tabular}
+  \end{columns}
+\end{frame}
+\demo{Démonstration}{Démo 1}{Étapes à montrer.}{\visuel[.5\textheight]{example-image}}{secours}
+\appendix
+\begin{frame}[label=secours]{Secours}
+  \visuel{example-image-a}
+  \source{Capture réalisée pendant les essais.}
+\end{frame}
+\end{document}

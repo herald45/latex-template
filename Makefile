@@ -3,7 +3,7 @@ LATEXMK := latexmk -pdf -interaction=nonstopmode -halt-on-error -cd
 
 DOCS := resume/main.tex report/main.tex report-partner/main.tex slides/main.tex
 
-.PHONY: all resume report report-partner slides check previews clean
+.PHONY: all resume report report-partner slides check test previews clean
 
 all: resume report report-partner slides
 
@@ -29,6 +29,10 @@ check: all
 	done
 	@echo "Tous les modèles compilent proprement."
 
+# Lance la suite de tests (tests/run.sh). Filtre facultatif : make test T=report/
+test:
+	@bash tests/run.sh $(T)
+
 # Met à jour les PDF et les aperçus PNG du README.
 previews: all
 	@mkdir -p docs/pdf docs/previews
@@ -45,4 +49,4 @@ previews: all
 	pdftoppm -png -r 50 -f 4 -l 4 -singlefile docs/pdf/slides.pdf docs/previews/slides-frame
 
 clean:
-	rm -rf resume/build report/build report-partner/build slides/build
+	rm -rf build resume/build report/build report-partner/build slides/build

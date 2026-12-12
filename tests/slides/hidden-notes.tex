@@ -1,0 +1,16 @@
+% Par défaut, le thème masque les notes orales : elles n'apparaissent pas
+% dans le PDF projeté.
+% test: pages=1
+% test: notext=Note cachée
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usetheme{UTCRouge}
+\title{Notes}
+\author{Prénom NOM}
+\begin{document}
+\begin{frame}{Slide}
+  Contenu.
+  \note{Note cachée.}
+\end{frame}
+\end{document}

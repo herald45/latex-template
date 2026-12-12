@@ -1,0 +1,28 @@
+% Bibliographie biblatex + biber : toutes les citations sont résolues et la
+% bibliographie apparaît dans la table des matières.
+% test: text=Bibliographie
+% test: text=Knuth
+\begin{filecontents*}[overwrite]{test.bib}
+@book{knuth1984,
+  author    = {Knuth, Donald E.},
+  title     = {The {\TeX}book},
+  publisher = {Addison-Wesley},
+  year      = {1984}
+}
+@online{utc,
+  author  = {{Université de technologie de Compiègne}},
+  title   = {Site officiel},
+  url     = {https://www.utc.fr},
+  urldate = {2026-12-01},
+  year    = {2026}
+}
+\end{filecontents*}
+\documentclass{utc-report}
+\usepackage[style=authoryear-comp,backend=biber]{biblatex}
+\addbibresource{test.bib}
+\begin{document}
+\tableofcontents
+\section{Références}
+Selon \textcite{knuth1984}, et d'après le site de l'école \parencite{utc}.
+\printbibliography[title={Bibliographie},heading=bibintoc]
+\end{document}

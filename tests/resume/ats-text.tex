@@ -1,0 +1,21 @@
+% Le texte du CV reste extractible par un logiciel de tri (ATS) : titres de
+% section en majuscules, symbole euro, accents et adresse e-mail lisibles tels
+% quels dans le PDF.
+% test: pages=1
+% test: text=EDUCATION
+% test: text=PROFESSIONAL EXPERIENCE
+% test: text=€50M
+% test: text=Compiègne
+% test: text=prenom.nom@etu.utc.fr
+\documentclass{resume}
+\begin{document}
+\cvheader{Prénom NOM}{\href{mailto:prenom.nom@etu.utc.fr}{prenom.nom@etu.utc.fr}}
+\section{Education}
+\entry{Université de Technologie de Compiègne}{Compiègne, France}
+      {Diplôme d'ingénieur}{2025 -- 2028}
+\section{Professional Experience}
+\entry{Entreprise}{Paris, France}{Apprenti}{2025 -- Present}
+\begin{itemize}
+  \item Reporting automatisé pour une entité de €50M de chiffre d'affaires.
+\end{itemize}
+\end{document}

@@ -1,0 +1,22 @@
+% Sans sigle UTC ni logos d'entreprise, la slide de titre et les blocs
+% \organisme compilent et affichent les noms seuls.
+% test: pages=2
+% test: text=Entreprise A
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usetheme{UTCRouge}
+\title{Soutenance de test}
+\subtitle{Sans logo}
+\author{Prénom NOM}
+\institute{UTC}
+\enseignant{Prénom NOM}
+\begin{document}
+\utctitleframe
+\begin{frame}{Équipe}
+  \begin{block}{Prénom NOM}
+    \organisme{Entreprise A}{entreprise-a.pdf}
+    Mission.
+  \end{block}
+\end{frame}
+\end{document}

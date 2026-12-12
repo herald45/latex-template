@@ -1,0 +1,17 @@
+% Les notes orales sont masquées par défaut, et le mode présentateur
+% (notes sur un second écran) compile et les affiche.
+% test: pages=1
+% test: text=Note pour le présentateur
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usetheme{UTCRouge}
+\setbeameroption{show notes on second screen=right}
+\title{Notes}
+\author{Prénom NOM}
+\begin{document}
+\begin{frame}{Slide}
+  Contenu.
+  \note{Note pour le présentateur.}
+\end{frame}
+\end{document}

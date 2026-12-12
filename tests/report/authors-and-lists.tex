@@ -1,0 +1,15 @@
+% Plusieurs auteurs séparés par \\ deviennent une liste à virgules dans le pied
+% de page, et \disableutcitemize rend les puces LaTeX standard.
+% test: text=Alice MARTIN, Bob DURAND
+\documentclass{utc-report}
+\author{Alice MARTIN \\ Bob DURAND}
+\disableutcitemize
+\begin{document}
+\section{Listes}
+\begin{itemize}
+  \item premier niveau
+  \begin{itemize}
+    \item second niveau
+  \end{itemize}
+\end{itemize}
+\end{document}
