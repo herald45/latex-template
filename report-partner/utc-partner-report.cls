@@ -88,7 +88,17 @@
 \rhead{\color{partner}\textbf{\theUV}}
 \cfoot{\thepage}
 \lfoot{\small{\def\\{\unskip, }\theauthor}}
-\rfoot{\raisebox{-0.2cm}{\partner@logo{height=0.6cm}}}
+% Sans logo, le nom de l'entreprise s'affiche en texte. S'il dépasse 40 % de
+% la largeur, il passe en petit sur plusieurs lignes au lieu de déborder.
+\newsavebox{\partner@namebox}
+\newcommand{\partner@footer}{%
+  \IfFileExists{\thepartnerlogo}%
+    {\raisebox{-0.2cm}{\includegraphics[height=0.6cm]{\thepartnerlogo}}}%
+    {\sbox{\partner@namebox}{\Large\bfseries\color{partner}\thepartner}%
+     \ifdim\wd\partner@namebox>0.4\headwidth
+       \parbox[b]{0.4\headwidth}{\raggedleft\small\bfseries\color{partner}\thepartner}%
+     \else\raisebox{-0.2cm}{\usebox{\partner@namebox}}\fi}}
+\rfoot{\partner@footer}
 
 % ===== SECTIONS =====
 \newcommand\sectionuline{%
