@@ -21,7 +21,7 @@ slides:
 
 # Compile tout, vérifie que le CV tient sur 1 page et qu'il n'y a aucune boîte qui déborde.
 check: all
-	@test "$$(pdfinfo resume/build/main.pdf | awk '/^Pages/{print $$2}')" = 1 \
+	@grep -q '^Output written on .* (1 page' resume/build/main.log \
 	  || { echo "Le CV dépasse une page"; exit 1; }
 	@for d in resume report report-partner slides; do \
 	  if grep -q "Overfull \\\\hbox" $$d/build/main.log; then \
