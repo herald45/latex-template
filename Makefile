@@ -38,9 +38,9 @@ previews: all
 	cp slides/build/main.pdf docs/pdf/slides.pdf
 	pdftoppm -png -r 60 -f 1 -l 1 -singlefile docs/pdf/resume.pdf docs/previews/resume
 	pdftoppm -png -r 50 -f 1 -l 1 -singlefile docs/pdf/report.pdf docs/previews/report-cover
-	pdftoppm -png -r 50 -f 4 -l 4 -singlefile docs/pdf/report.pdf docs/previews/report-page
+	pdftoppm -png -r 50 -f 3 -l 3 -singlefile docs/pdf/report.pdf docs/previews/report-page
 	pdftoppm -png -r 50 -f 1 -l 1 -singlefile docs/pdf/report-partner.pdf docs/previews/report-partner-cover
-	pdftoppm -png -r 50 -f 4 -l 4 -singlefile docs/pdf/report-partner.pdf docs/previews/report-partner-page
+	pdftoppm -png -r 50 -f 9 -l 9 -singlefile docs/pdf/report-partner.pdf docs/previews/report-partner-page
 	pdftoppm -png -r 50 -f 1 -l 1 -singlefile docs/pdf/slides.pdf docs/previews/slides-cover
 	pdftoppm -png -r 50 -f 4 -l 4 -singlefile docs/pdf/slides.pdf docs/previews/slides-frame
 
