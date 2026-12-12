@@ -18,6 +18,7 @@
 \RequirePackage{enumitem}
 \RequirePackage{fancyhdr}
 \RequirePackage[normalem]{ulem}
+\RequirePackage{titlesec}
 \RequirePackage{etoolbox}
 \RequirePackage{csvsimple}
 \RequirePackage{xstring}
@@ -93,9 +94,12 @@
 \newcommand\sectionuline{%
   \bgroup\markoverwith{\textcolor{utcyellow}{\rule[-0.5ex]{0.1mm}{0.5mm}}}\ULon}
 
-\renewcommand\section{\@startsection{section}{1}{\z@}%
-  {-3.5ex \@plus -1ex \@minus -.2ex}{2.3ex \@plus .2ex}%
-  {\normalfont\LARGE\bfseries\raggedright\color{partner}\sectionuline}}
+% Le soulignement s'applique au texte du titre seul (dernier argument de
+% \titleformat) : ulem peut ainsi couper un titre long en fin de ligne. Le
+% numéro et l'espace qui le suit sont soulignés aussi, pour un trait continu.
+\titleformat{\section}{\normalfont\LARGE\bfseries\raggedright\color{partner}}%
+  {\sectionuline{\thesection.\hspace{0.5em}}}{0pt}{\sectionuline}
+\titlespacing*{\section}{0pt}{3.5ex plus 1ex minus .2ex}{2.3ex plus .2ex}
 \renewcommand\subsection{\@startsection{subsection}{2}{0em}%
   {-3ex \@plus -0.8ex \@minus -.2ex}{1.8ex \@plus .2ex}%
   {\normalfont\Large\bfseries\raggedright\color{partnerdark}}}
