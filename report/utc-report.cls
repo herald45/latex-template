@@ -66,7 +66,7 @@
 \setlength{\footskip}{15mm}
 \renewcommand{\footrule}{{\color{utcyellow}\hrule width\headwidth height\footrulewidth\vskip+2mm}}
 
-\lhead{\utc@logo{height=1cm}{branding/utc_icon.png} \small\leftmark}
+\lhead{\utc@logo{height=1cm}{branding/utc_icon.png} \parbox[b]{0.8\headwidth}{\raggedright\small\leftmark}}
 \rhead{\theUV}
 \cfoot{\thepage}
 \lfoot{\small{\def\\{\unskip, }\theauthor}}
