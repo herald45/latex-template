@@ -2,75 +2,76 @@
 
 # LaTeX Templates
 
-**Mes modèles LaTeX : CV une page, rapport UTC, rapport UTC × entreprise et slides de soutenance.**
+**My LaTeX templates: one-page resume, UTC report, UTC × company report and defense slides.**
 
-*Quatre modèles pdfLaTeX prêts pour Overleaf ou une compilation locale, chacun dans son dossier.*
+*Four pdfLaTeX templates, ready for Overleaf or a local build, each in its own folder.*
 
 [![CI](https://img.shields.io/github/actions/workflow/status/herald45/latex-template/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI)](.github/workflows/ci.yml)
-[![LaTeX](https://img.shields.io/badge/LaTeX-pdfLaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)](#démarrage-rapide)
+[![LaTeX](https://img.shields.io/badge/LaTeX-pdfLaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)](#quick-start)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
 <p align="center">
-  <a href="#aperçu">Aperçu</a> •
-  <a href="#démarrage-rapide">Démarrage rapide</a> •
+  <a href="#overview">Overview</a> •
+  <a href="#quick-start">Quick start</a> •
   <a href="#logos">Logos</a> •
-  <a href="#commandes">Commandes</a> •
-  <a href="#conventions-de-commit">Commits</a> •
-  <a href="CONTRIBUTING.md">Contribuer</a>
+  <a href="#commands">Commands</a> •
+  <a href="#tests">Tests</a> •
+  <a href="#reusing-a-template">Reuse</a> •
+  <a href="#commit-conventions">Commits</a> •
+  <a href="CONTRIBUTING.md">Contributing</a>
 </p>
 
 </div>
 
 ---
 
-## Aperçu
+## Overview
 
-### CV une page (`resume.cls`)
+### One-page resume (`resume.cls`)
 
-CV sobre pour le conseil, la banque et la tech : une colonne, filets fins, dates
-alignées à droite. La police Palatino et les titres en majuscules gardent le
-texte lisible par les logiciels de tri (ATS), symbole € compris.
+A clean resume for consulting, banking and tech: one column, thin rules,
+right-aligned dates. The Palatino font and uppercase headings keep the text
+readable by applicant tracking systems (ATS), euro sign included.
 
-<a href="docs/pdf/resume.pdf"><img src="docs/previews/resume.png" width="300" alt="CV une page avec sections Education, Experience, Projects, Skills"></a>
+<a href="docs/pdf/resume.pdf"><img src="docs/previews/resume.png" width="300" alt="One-page resume with Education, Experience, Projects and Skills sections"></a>
 
-### Rapport UTC (`utc-report.cls`)
+### UTC report (`utc-report.cls`)
 
-Rapport d'UV ou de projet : page de garde à filets jaunes, en-tête avec la
-section courante et le code d'UV, sections soulignées en jaune, puces jaunes,
-bibliographie `biblatex` et citations d'entretien tirées d'un CSV.
+Course or project report: cover page with yellow rules, running header with the
+current section and the course code, yellow-underlined sections, yellow bullets,
+`biblatex` bibliography and interview quotes read from a CSV file.
 
-| Page de garde | Contenu |
+| Cover page | Content |
 | :---: | :---: |
-| <a href="docs/pdf/report.pdf"><img src="docs/previews/report-cover.png" width="240" alt="Page de garde du rapport UTC"></a> | <a href="docs/pdf/report.pdf"><img src="docs/previews/report-page.png" width="240" alt="Page avec figure et tableau"></a> |
+| <a href="docs/pdf/report.pdf"><img src="docs/previews/report-cover.png" width="240" alt="UTC report cover page"></a> | <a href="docs/pdf/report.pdf"><img src="docs/previews/report-page.png" width="240" alt="Page with a figure and a table"></a> |
 
-### Rapport UTC × entreprise (`utc-partner-report.cls`)
+### UTC × company report (`utc-partner-report.cls`)
 
-Rapport d'apprentissage (AE01, AE02), de stage ou de projet industriel co-signé
-avec une entreprise : double identité visuelle (jaune UTC + couleur de
-l'entreprise), logos côte à côte, champs tuteur UTC, maître d'apprentissage,
-service et période, frise Gantt des missions. Conçu à partir de mon rapport
-Safran : le nom, le logo et les couleurs de l'entreprise sont des réglages.
+Apprenticeship (AE01, AE02), internship or industrial project report co-branded
+with a company: dual visual identity (UTC yellow + company colour), logos side
+by side, fields for the UTC tutor, the company mentor, the department and the
+period, and a Gantt timeline of the assignments. Built from my Safran report:
+the company name, logo and colours are settings.
 
-| Page de garde | Annexes et frise |
+| Cover page | Appendix and timeline |
 | :---: | :---: |
-| <a href="docs/pdf/report-partner.pdf"><img src="docs/previews/report-partner-cover.png" width="240" alt="Page de garde UTC x entreprise"></a> | <a href="docs/pdf/report-partner.pdf"><img src="docs/previews/report-partner-page.png" width="240" alt="Annexes avec frise Gantt"></a> |
+| <a href="docs/pdf/report-partner.pdf"><img src="docs/previews/report-partner-cover.png" width="240" alt="UTC x company cover page"></a> | <a href="docs/pdf/report-partner.pdf"><img src="docs/previews/report-partner-page.png" width="240" alt="Appendix with Gantt timeline"></a> |
 
-### Slides de soutenance (`beamerthemeUTCRouge.sty`)
+### Defense slides (`beamerthemeUTCRouge.sty`)
 
-Thème Beamer 16:9 issu de ma soutenance AI03 : bandeau rouge UTC, blocs
-arrondis, pied de page en trois zones, notes orales masquées, macros pour les
-images, les étapes, les barres de durée, les logos d'entreprise et les slides de
-démo avec lien vers une slide de secours.
+A 16:9 Beamer theme taken from my AI03 defense: UTC red title band, rounded
+blocks, three-part footer, hidden speaker notes, and macros for images, steps,
+duration bars, company logos and demo slides linking to a backup slide.
 
-| Titre | Résultats |
+| Title | Results |
 | :---: | :---: |
-| <a href="docs/pdf/slides.pdf"><img src="docs/previews/slides-cover.png" width="300" alt="Slide de titre"></a> | <a href="docs/pdf/slides.pdf"><img src="docs/previews/slides-frame.png" width="300" alt="Slide de résultats"></a> |
+| <a href="docs/pdf/slides.pdf"><img src="docs/previews/slides-cover.png" width="300" alt="Title slide"></a> | <a href="docs/pdf/slides.pdf"><img src="docs/previews/slides-frame.png" width="300" alt="Results slide"></a> |
 
 ---
 
-## Démarrage rapide
+## Quick start
 
-**Prérequis :** TeX Live (`pdflatex`, `biber`), `latexmk`, GNU Make, `poppler-utils`.
+**Requirements:** TeX Live (`pdflatex`, `biber`), `latexmk`, GNU Make, `poppler-utils`.
 
 ```sh
 # macOS
@@ -78,87 +79,124 @@ brew install --cask mactex
 # Ubuntu / Debian
 sudo apt-get install make latexmk biber lmodern poppler-utils \
   texlive-fonts-recommended texlive-lang-french texlive-latex-extra \
-  texlive-pictures texlive-science texlive-bibtex-extra
+  texlive-pictures texlive-science texlive-bibtex-extra texlive-plain-generic
 
 git clone https://github.com/herald45/latex-template.git
 cd latex-template
 make check
 ```
 
-| Modèle | Point d'entrée | À modifier |
+| Template | Entry point | What to edit |
 | :--- | :--- | :--- |
-| CV | [`resume/main.tex`](resume/main.tex) | le contenu de `main.tex` |
-| Rapport UTC | [`report/main.tex`](report/main.tex) | métadonnées de `main.tex`, [`report/sections/`](report/sections), `references.bib` |
-| Rapport UTC × entreprise | [`report-partner/main.tex`](report-partner/main.tex) | métadonnées et couleurs de `main.tex`, [`report-partner/sections/`](report-partner/sections) |
-| Slides | [`slides/main.tex`](slides/main.tex) | métadonnées et slides de `main.tex` |
+| Resume | [`resume/main.tex`](resume/main.tex) | the content of `main.tex` |
+| UTC report | [`report/main.tex`](report/main.tex) | metadata in `main.tex`, [`report/sections/`](report/sections), `references.bib` |
+| UTC × company report | [`report-partner/main.tex`](report-partner/main.tex) | metadata and colours in `main.tex`, [`report-partner/sections/`](report-partner/sections) |
+| Slides | [`slides/main.tex`](slides/main.tex) | metadata and slides in `main.tex` |
 
-**Overleaf :** zippez un dossier (`resume/`, `report/`, `report-partner/` ou
-`slides/`), importez-le comme nouveau projet et choisissez **pdfLaTeX**.
+**Overleaf:** zip one folder (`resume/`, `report/`, `report-partner/` or
+`slides/`), upload it as a new project and select **pdfLaTeX**.
 
 ---
 
 ## Logos
 
-**Les logos officiels ne sont pas dans ce dépôt, et c'est voulu.**
+**Official logos are not in this repository, on purpose.**
 
-Le logo de l'UTC et ceux des entreprises (Safran, etc.) sont des marques
-protégées : les publier dans un dépôt public demande une autorisation. L'UTC
-encadre l'usage de son logo dans ses
-[mentions légales](https://www.utc.fr/mentions-legales/), et le dépôt dont
-s'inspire ce projet,
+The UTC logo and company logos (Safran, etc.) are protected trademarks:
+publishing them in a public repository requires permission. UTC regulates the
+use of its logo in its [legal notice](https://www.utc.fr/mentions-legales/),
+and the repository this project draws on,
 [utc-latex-template](https://github.com/jonathan-is-working/utc-latex-template),
-fait le même choix de ne pas publier le logo UTC.
+also chose not to publish the UTC logo.
 
-**Comment ajouter vos logos.** Si vous avez le droit de les utiliser (étudiant
-ou personnel UTC, alternant autorisé par son entreprise), déposez-les dans le
-dossier `branding/` du modèle concerné :
+**How to add your logos.** If you are allowed to use them (UTC student or
+staff, apprentice authorised by their company), put them in the `branding/`
+folder of the template:
 
-| Modèle | Fichier | Où il apparaît |
+| Template | File | Where it appears |
 | :--- | :--- | :--- |
-| `report/`, `report-partner/` | `branding/utc_su_logo.png` | page de garde |
-| `report/`, `report-partner/` | `branding/utc_icon.png` | en-tête et pied de page |
-| `report-partner/` | `branding/partner_logo.png` | page de garde et pied de page (logo de l'entreprise) |
-| `slides/` | `branding/utc_sigle.png` | slide de titre |
-| `slides/` | `logos/<fichier>` | blocs `\organisme{Nom}{fichier}` |
+| `report/`, `report-partner/` | `branding/utc_su_logo.png` | cover page |
+| `report/`, `report-partner/` | `branding/utc_icon.png` | header and footer |
+| `report-partner/` | `branding/partner_logo.png` | cover page and footer (company logo) |
+| `slides/` | `branding/utc_sigle.png` | title slide |
+| `slides/` | `logos/<file>` | `\organisme{Name}{file}` blocks |
 
-Le logo UTC officiel se télécharge sur
-[Graphismes-UTC](https://gitlab.utc.fr/LaTeX-UTC/Graphismes-UTC) (accès UTC).
+The official UTC logo can be downloaded from
+[Graphismes-UTC](https://gitlab.utc.fr/LaTeX-UTC/Graphismes-UTC) (UTC login).
 
-**Git les ignore.** Le `.gitignore` exclut le contenu de chaque `branding/`
-(seul son `README.md` est versionné) : vous ne pouvez pas publier un logo par
-erreur en faisant `git add .`.
+**Git ignores them.** `.gitignore` excludes the content of every `branding/`
+folder (only its `README.md` is tracked), so `git add .` cannot publish a logo
+by mistake. A test also fails if an image is ever tracked there.
 
-**Sans logo, tout compile quand même.** Chaque modèle teste la présence du
-fichier : s'il manque, la page de garde affiche le nom en texte (« UTC –
-Université de Technologie de Compiègne », le nom de l'entreprise), et l'en-tête
-ou la slide de titre s'affichent simplement sans image. Les aperçus de ce README
-sont générés sans aucun logo.
+**Everything compiles without logos.** Each template checks whether the file
+exists: if not, the cover page shows the name as text ("UTC – Université de
+Technologie de Compiègne", the company name), and the header or title slide
+simply shows no image. The previews in this README are built without any logo.
 
 ---
 
-## Commandes
+## Commands
 
-| Commande | Effet |
+| Command | Effect |
 | :--- | :--- |
-| `make` | Compile les quatre modèles. |
-| `make resume` / `report` / `report-partner` / `slides` | Compile un seul modèle dans `<dossier>/build/`. |
-| `make check` | Compile tout, vérifie que le CV tient sur une page et qu'aucune ligne ne déborde. |
-| `make previews` | Met à jour les PDF de `docs/pdf/` et les aperçus PNG du README. |
-| `make clean` | Supprime les dossiers `build/`. |
+| `make` | Builds the four templates. |
+| `make resume` / `report` / `report-partner` / `slides` | Builds one template into `<folder>/build/`. |
+| `make check` | Builds everything, checks that the resume fits on one page and that no line overflows. |
+| `make test` | Runs the test suite (`make test T=report/` for one template). |
+| `make previews` | Updates the PDFs in `docs/pdf/` and the README preview images. |
+| `make clean` | Deletes the `build/` folders. |
 
 ---
 
-## Conventions de commit
+## Tests
 
-L'historique suit [Conventional Commits](https://www.conventionalcommits.org/) :
-`feat(report): …`, `fix(slides): …`, `docs: …`, `chore(ci): …`. Scopes utilisés :
-`resume`, `report`, `report-partner`, `slides`, `ci`, `readme`.
+`make test` builds 20 edge cases in isolated copies of the templates, like an
+Overleaf project imported from a fresh clone, and fails on any overflowing box,
+undefined reference or missing character. The cases cover:
+
+- **resume:** ATS-extractable text (uppercase headings, €, accents), very long
+  entries, special characters, one page guaranteed;
+- **reports:** with and without logos, very long section titles, default
+  metadata, optional fields, CSV interview quotes, bibliography;
+- **slides:** with and without logos, hidden and shown speaker notes, links to
+  backup slides;
+- **repository:** no tracked logo, identical UTC palette in both reports.
+
+CI runs `make check` then `make test` on every push. Details and how to add a
+case: [`tests/README.md`](tests/README.md).
 
 ---
 
-## Licence
+## Reusing a template
 
-Voir aussi le [CHANGELOG](CHANGELOG.md).
+Each folder is self-contained and documented: its `README.md` lists every
+macro with its arguments, defaults and a minimal example.
 
-[MIT](LICENSE). Inspiré de
+| Template | Macro reference |
+| :--- | :--- |
+| Resume | [`resume/README.md`](resume/README.md) |
+| UTC report | [`report/README.md`](report/README.md) |
+| UTC × company report | [`report-partner/README.md`](report-partner/README.md) |
+| Slides | [`slides/README.md`](slides/README.md) |
+
+**With an AI coding assistant** (Claude Code, Codex, Cursor…):
+[`AGENTS.md`](AGENTS.md) gives the repository map, the commands and the rules to
+follow (self-contained folders, no tracked logo, zero overflow). `CLAUDE.md`
+imports it.
+
+---
+
+## Commit conventions
+
+History follows [Conventional Commits](https://www.conventionalcommits.org/):
+`feat(report): …`, `fix(slides): …`, `docs: …`, `chore(ci): …`. Scopes in use:
+`resume`, `report`, `report-partner`, `slides`, `ci`, `readme`. The message body
+explains the why of every `feat`, `fix` or `test` commit.
+
+---
+
+## License
+
+[MIT](LICENSE). Inspired by
 [jonathan-is-working/utc-latex-template](https://github.com/jonathan-is-working/utc-latex-template).
+See also the [CHANGELOG](CHANGELOG.md).
