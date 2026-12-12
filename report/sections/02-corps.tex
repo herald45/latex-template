@@ -1,0 +1,37 @@
+\section{Développement}
+
+\subsection{Figures}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.55\linewidth]{example-image}
+  \caption{Une figure centrée, légende en italique}
+  \label{fig:exemple}
+\end{figure}
+
+La figure~\ref{fig:exemple} illustre le style des légendes.
+
+\subsection{Tableaux}
+
+\begin{table}[H]
+  \centering
+  \begin{tabular}{lrr}
+    \toprule
+    Indicateur & 2025 & 2026 \\
+    \midrule
+    Effectif   & 120  & 135  \\
+    Taux (\%)  & 8,2  & 9,1  \\
+    \bottomrule
+  \end{tabular}
+  \caption{Un tableau \texttt{booktabs}}
+\end{table}
+
+\subsection{Citations d'entretien}
+
+Les verbatims sont stockés dans \texttt{annexes/citations.csv} et appelés par
+leur identifiant :
+
+\citeentretien{E1}
+
+\subsubsection{Niveau 3}
+Les sous-sous-sections sont en gris UTC.

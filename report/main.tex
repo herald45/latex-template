@@ -1,0 +1,34 @@
+% Rapport UTC -- point d'entrée. Modifiez les métadonnées puis sections/.
+\documentclass{utc-report}
+
+\usepackage[style=authoryear-comp,maxcitenames=2,mincitenames=1,dashed=false,backend=biber]{biblatex}
+\addbibresource{references.bib}
+
+\UV{UV01}
+\title{Titre du rapport}
+\subtitle{Sous-titre qui précise l'angle d'analyse}
+\author{Prénom NOM \\ Prénom NOM}
+\supervisor{Enseignant : Prénom NOM}
+% \partnerlogotitle{branding/partner_logo.png}   % logo partenaire (optionnel)
+% \partnerlogofooter{branding/partner_logo.png}
+
+\begin{document}
+
+\maketitlepage
+
+\tableofcontents
+\listoffigures
+\listoftables
+\clearpage
+
+\input{sections/01-introduction}
+\input{sections/02-corps}
+\input{sections/03-conclusion}
+\clearpage
+
+\appendix
+\input{annexes/annexes}
+
+\printbibliography[title={Bibliographie},heading=bibintoc]
+
+\end{document}
