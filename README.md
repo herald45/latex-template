@@ -98,16 +98,40 @@ make check
 
 ## Logos
 
-Les logos officiels (UTC, entreprises) ne sont pas publiés dans ce dépôt. Si
-vous avez le droit de les utiliser, déposez-les dans le dossier `branding/` du
-modèle (voir le `README.md` de chaque dossier) :
+**Les logos officiels ne sont pas dans ce dépôt, et c'est voulu.**
 
-- `report/branding/` et `report-partner/branding/` : `utc_su_logo.png`, `utc_icon.png`
-- `report-partner/branding/partner_logo.png` : logo de l'entreprise
-- `slides/branding/utc_sigle.png`, et les logos d'entreprise dans `slides/logos/`
+Le logo de l'UTC et ceux des entreprises (Safran, etc.) sont des marques
+protégées : les publier dans un dépôt public demande une autorisation. L'UTC
+encadre l'usage de son logo dans ses
+[mentions légales](https://www.utc.fr/mentions-legales/), et le dépôt dont
+s'inspire ce projet,
+[utc-latex-template](https://github.com/jonathan-is-working/utc-latex-template),
+fait le même choix de ne pas publier le logo UTC.
 
-Ces dossiers sont ignorés par git. Sans logo, chaque modèle compile quand même
-et affiche un texte à la place.
+**Comment ajouter vos logos.** Si vous avez le droit de les utiliser (étudiant
+ou personnel UTC, alternant autorisé par son entreprise), déposez-les dans le
+dossier `branding/` du modèle concerné :
+
+| Modèle | Fichier | Où il apparaît |
+| :--- | :--- | :--- |
+| `report/`, `report-partner/` | `branding/utc_su_logo.png` | page de garde |
+| `report/`, `report-partner/` | `branding/utc_icon.png` | en-tête et pied de page |
+| `report-partner/` | `branding/partner_logo.png` | page de garde et pied de page (logo de l'entreprise) |
+| `slides/` | `branding/utc_sigle.png` | slide de titre |
+| `slides/` | `logos/<fichier>` | blocs `\organisme{Nom}{fichier}` |
+
+Le logo UTC officiel se télécharge sur
+[Graphismes-UTC](https://gitlab.utc.fr/LaTeX-UTC/Graphismes-UTC) (accès UTC).
+
+**Git les ignore.** Le `.gitignore` exclut le contenu de chaque `branding/`
+(seul son `README.md` est versionné) : vous ne pouvez pas publier un logo par
+erreur en faisant `git add .`.
+
+**Sans logo, tout compile quand même.** Chaque modèle teste la présence du
+fichier : s'il manque, la page de garde affiche le nom en texte (« UTC –
+Université de Technologie de Compiègne », le nom de l'entreprise), et l'en-tête
+ou la slide de titre s'affichent simplement sans image. Les aperçus de ce README
+sont générés sans aucun logo.
 
 ---
 
