@@ -15,7 +15,8 @@
   <a href="#démarrage-rapide">Démarrage rapide</a> •
   <a href="#logos">Logos</a> •
   <a href="#commandes">Commandes</a> •
-  <a href="#conventions-de-commit">Commits</a>
+  <a href="#conventions-de-commit">Commits</a> •
+  <a href="CONTRIBUTING.md">Contribuer</a>
 </p>
 
 </div>
@@ -156,6 +157,8 @@ L'historique suit [Conventional Commits](https://www.conventionalcommits.org/) :
 ---
 
 ## Licence
+
+Voir aussi le [CHANGELOG](CHANGELOG.md).
 
 [MIT](LICENSE). Inspiré de
 [jonathan-is-working/utc-latex-template](https://github.com/jonathan-is-working/utc-latex-template).
