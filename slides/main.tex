@@ -1,0 +1,94 @@
+% Soutenance UTC (16:9). Les notes orales (\note) sont masquées par défaut.
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{lmodern}
+\usetheme{UTCRouge}
+
+\title{Projet UV01 -- Titre de la soutenance}
+\subtitle{Sous-titre court}
+\author[Équipe]{Prénom NOM \and Prénom NOM\texorpdfstring{\\}{, } Prénom NOM \and Prénom NOM}
+\institute{Université de technologie de Compiègne -- Génie informatique}
+\enseignant{Prénom NOM}
+\date{Semestre A2026}
+\footleft{UV01 -- UTC}
+\footcenter{Titre court}
+
+\begin{document}
+
+\utctitleframe
+
+\begin{frame}{Qui sommes-nous ?}
+  \begin{columns}[T,onlytextwidth]
+    \column{.48\textwidth}
+    \begin{block}{Prénom NOM}
+      \small\organisme{Entreprise A}{entreprise-a.pdf}
+      Mission principale en une ligne.
+    \end{block}
+    \column{.48\textwidth}
+    \begin{block}{Prénom NOM}
+      \small\organisme{Entreprise B}{entreprise-b.pdf}
+      Mission principale en une ligne.
+    \end{block}
+  \end{columns}
+  \note{Chacun présente son entreprise et sa mission.}
+\end{frame}
+
+\begin{frame}{Objectif et démarche}
+  \centering
+  \begin{tikzpicture}[node distance=4mm,
+    e/.style={draw=rougeUTC,rounded corners,minimum height=14mm,text width=29mm,align=center},
+    a/.style={-{Stealth[length=2mm]},rougeUTC,thick}]
+    \node[e] (a) {\textbf{Partie I}\\Choisir};
+    \node[e,right=of a] (b) {\textbf{Partie II}\\Configurer};
+    \node[e,right=of b] (c) {\textbf{Partie III}\\Mesurer};
+    \node[e,right=of c] (d) {\textbf{Partie IV}\\Conclure};
+    \draw[a] (a)--(b); \draw[a] (b)--(c); \draw[a] (c)--(d);
+  \end{tikzpicture}
+  \vspace{5mm}
+  \begin{block}{Question}
+    La question à laquelle la soutenance répond, en une phrase.
+  \end{block}
+\end{frame}
+
+\section{Résultats}
+\begin{frame}{Partie III -- Résultats}
+  \begin{columns}[c,onlytextwidth]
+    \column{.48\textwidth}
+    \etape{1. Mesurer}{Ce qui a été mesuré et comment.}
+    \etape{2. Comparer}{Ce que la comparaison montre.}
+    \column{.48\textwidth}
+    \centering
+    \begin{tabular}{lrr}
+      \toprule
+      Scénario & Durée (s) & Statut \\
+      \midrule
+      A & 2,3 & OK \\
+      B & 4,1 & OK \\
+      \bottomrule
+    \end{tabular}
+    \vspace{4mm}
+    \begin{tabular}{l l r}
+      \barreduree{A}{2.3}{2,3 s}
+      \barreduree{B}{4.1}{4,1 s}
+    \end{tabular}
+  \end{columns}
+\end{frame}
+
+\demo{Démonstration}{Démo 1}{Étapes à montrer en direct.}{\visuel[.5\textheight]{example-image}}{secours}
+
+\begin{frame}{Conclusion}
+  \begin{itemize}
+    \item Réponse à la question ;
+    \item limites ;
+    \item perspectives.
+  \end{itemize}
+\end{frame}
+
+\appendix
+\begin{frame}[label=secours]{Secours -- Captures}
+  \visuel{example-image-a}
+  \source{Capture réalisée pendant les essais.}
+\end{frame}
+
+\end{document}

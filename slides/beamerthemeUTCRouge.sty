@@ -1,0 +1,85 @@
+% beamerthemeUTCRouge.sty -- thème Beamer UTC rouge (soutenances de projet)
+% Basé sur Madrid : bandeau de titre rouge UTC, blocs arrondis, pied de page
+% en trois zones (gauche / centre / numéro), notes orales masquées.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{beamerthemeUTCRouge}[2026/12/12 Theme UTC rouge]
+
+\RequirePackage{booktabs,tabularx,tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usetheme{Madrid}
+
+% ===== COULEURS =====
+\definecolor{rougeUTC}{HTML}{B00000}
+\definecolor{rougeFonce}{HTML}{840000}
+\definecolor{roseGris}{HTML}{F3E8E8}
+\setbeamercolor{structure}{fg=rougeUTC}
+\setbeamercolor{frametitle}{fg=white,bg=rougeUTC}
+\setbeamercolor{title}{fg=white,bg=rougeUTC}
+\setbeamercolor{block title}{fg=white,bg=rougeFonce}
+\setbeamercolor{block body}{fg=black,bg=roseGris}
+\setbeamercolor{author in head/foot}{fg=white,bg=rougeUTC}
+\setbeamercolor{button}{fg=white,bg=rougeFonce}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[diamond]
+\setbeamertemplate{blocks}[rounded][shadow=true]
+
+% Notes orales : masquées par défaut. Pour un PDF présentateur, mettez
+% \setbeameroption{show notes on second screen=right} dans main.tex.
+\setbeameroption{hide notes}
+
+% ===== PIED DE PAGE =====
+\newcommand{\footleft}[1]{\def\utc@footleft{#1}}
+\newcommand{\footcenter}[1]{\def\utc@footcenter{#1}}
+\footleft{UTC}\footcenter{}
+\setbeamertemplate{footline}{%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=2.2ex,dp=.85ex,leftskip=3mm,rightskip=3mm]{author in head/foot}
+  \makebox[.29\paperwidth][l]{\utc@footleft}\hfill
+  \makebox[.33\paperwidth][c]{\utc@footcenter}\hfill
+  \makebox[.29\paperwidth][r]{\insertframenumber{} / \inserttotalframenumber}
+  \end{beamercolorbox}}
+
+% ===== PAGE DE TITRE =====
+% \enseignant{Nom} ajoute une ligne sous l'établissement.
+% Le sigle UTC (branding/utc_sigle.png) s'affiche en haut à droite s'il existe.
+\newcommand{\enseignant}[1]{\def\utc@enseignant{#1}}
+\newcommand{\utctitleframe}{%
+  \begin{frame}[plain]
+    \hfill\IfFileExists{branding/utc_sigle.png}{\includegraphics[height=8mm]{branding/utc_sigle.png}}{}\par
+    \vfill
+    \begin{beamercolorbox}[sep=3mm,center,rounded=true,shadow=true]{title}
+      {\Large\inserttitle\par}\smallskip{\normalsize\insertsubtitle\par}
+    \end{beamercolorbox}
+    \vfill
+    \centering
+    \insertauthor\par\medskip
+    {\small\insertinstitute\par
+      \ifdefined\utc@enseignant Enseignant : \utc@enseignant\par\fi}
+    \medskip\textit{\insertdate}
+    \vfill
+  \end{frame}}
+
+% ===== MACROS DE MISE EN PAGE =====
+% Image centrée qui tient dans la slide : \visuel[hauteur]{fichier}
+\newcommand{\visuel}[2][.57\textheight]{%
+  \centering\includegraphics[width=\linewidth,height=#1,keepaspectratio]{#2}\par}
+% Source en petit sous une figure : \source{texte}
+\newcommand{\source}[1]{\par\smallskip{\scriptsize\itshape #1}\par}
+% Étape numérotée : \etape{1. Titre}{texte}
+\newcommand{\etape}[2]{\textbf{\textcolor{rougeFonce}{#1}}\par\smallskip #2\par\medskip}
+% Barre de durée dans un tabular à 3 colonnes : \barreduree{label}{longueur cm}{valeur}
+\newcommand{\barreduree}[3]{#1 & \textcolor{rougeUTC}{\rule{#2cm}{2.8mm}} & #3 \\[2mm]}
+% Ligne « organisme + logo » dans un bloc : \organisme{Nom}{fichier dans logos/}
+\newcommand{\organisme}[2]{%
+  \noindent\makebox[\linewidth][l]{\textbf{#1}\hfill
+    \IfFileExists{logos/#2}{\raisebox{-.5\height}{\includegraphics[width=23mm,height=10mm,keepaspectratio]{logos/#2}}}{}}%
+  \par\smallskip}
+% Slide de démo : \demo{Titre}{Démo n}{consignes}{visuel}{label de la slide de secours}
+\newcommand{\demo}[5]{%
+  \begin{frame}{#1}
+    \begin{columns}[T,onlytextwidth]
+      \column{.36\textwidth}
+      {\Large\color{rougeFonce}\textbf{#2}}\par\medskip #3
+      \column{.60\textwidth} #4
+    \end{columns}
+    \vspace{2mm}\hyperlink{#5}{\beamerbutton{Support de secours}}
+  \end{frame}}
