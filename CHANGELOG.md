@@ -4,13 +4,19 @@ Toutes les évolutions notables de ce dépôt. Format inspiré de
 [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions selon
 [SemVer](https://semver.org/lang/fr/).
 
-## [Unreleased]
+## [1.1.0] - 2026-12-12
 
 ### Ajouté
 - `tests/` : 20 cas limites compilés en isolation (`make test`), lancés en CI,
   avec les logs joints en cas d'échec.
 - Un `README.md` par modèle avec la référence complète des macros.
 - `AGENTS.md` (et `CLAUDE.md`) : carte du dépôt et règles pour les assistants IA.
+
+### Modifié
+- CI : actions `checkout` et `upload-artifact` en v7 (Node.js 24).
+- Le `README.md` racine est en anglais.
+- `make check` lit le nombre de pages du CV dans le log : plus besoin de
+  poppler.
 
 ### Corrigé
 - Les titres de section longs passent à la ligne dans le corps des deux
