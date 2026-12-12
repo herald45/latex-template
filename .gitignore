@@ -1,0 +1,25 @@
+# Build LaTeX
+build/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+
+# Logos officiels (UTC, entreprise) : à déposer en local, jamais versionnés
+**/branding/*
+!**/branding/README.md
+
+# Système
+.DS_Store
